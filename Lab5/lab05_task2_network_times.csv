@@ -1,0 +1,36 @@
+device_a,device_b,minutes,link_type
+N01,N02,20,Internet link
+N02,N03,30,Firewall-inspected link
+N02,N04,30,Firewall-inspected link
+N02,N30,60,Sensor link (isolated)
+N03,N04,2,Core inter-switch link
+N03,N05,10,Server link
+N03,N06,12,Server link
+N03,N07,15,Hardened / segmented link
+N03,N12,4,Core-to-access switch
+N03,N13,4,Core-to-access switch
+N04,N08,25,Hardened / segmented link
+N04,N09,20,Hardened / segmented link
+N04,N10,8,Server link
+N04,N11,18,Hardened / segmented link
+N04,N14,4,Core-to-access switch
+N04,N15,4,Core-to-access switch
+N08,N09,3,Server link
+N08,N18,9,Server link
+N08,N23,6,Server link
+N10,N11,5,Server link
+N10,N17,7,Server link
+N12,N16,5,Access link
+N12,N17,5,Access link
+N13,N18,5,Access link
+N13,N19,5,Access link
+N13,N20,15,Hardened / segmented link
+N14,N21,5,Server link
+N14,N22,5,Server link
+N14,N23,6,Server link
+N15,N24,5,Access link
+N15,N25,5,Access link
+N15,N26,5,Access link
+N15,N27,20,Wi-Fi uplink
+N27,N28,10,Wi-Fi link
+N27,N29,10,Wi-Fi link

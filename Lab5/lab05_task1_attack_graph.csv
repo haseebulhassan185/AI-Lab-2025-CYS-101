@@ -1,0 +1,36 @@
+from,to,effort_hours,technique
+Internet,Web-Server,8,SQL injection
+Internet,Mail-Server,9,Unpatched mail service
+Internet,VPN-Gateway,10,Credential stuffing
+Internet,Guest-WiFi,4,Weak WiFi password
+Internet,Employee-Laptop,6,Phishing email
+Web-Server,App-Server,12,Web shell and pivot
+Web-Server,File-Server,14,Misconfigured share
+Mail-Server,Employee-Laptop,3,Malicious attachment
+Mail-Server,HR-Workstation,4,Targeted phishing
+VPN-Gateway,Employee-Laptop,2,Valid VPN session
+VPN-Gateway,Jump-Server,12,Reused admin password
+Guest-WiFi,Employee-Laptop,7,ARP spoofing
+Guest-WiFi,Dev-Workstation,9,"Flat network, no VLAN"
+Employee-Laptop,HR-Workstation,5,SMB relay
+Employee-Laptop,File-Server,6,Weak share password
+Employee-Laptop,Dev-Workstation,4,RDP with reused password
+HR-Workstation,File-Server,5,Saved credentials
+HR-Workstation,Finance-Server,11,Stolen finance login
+Dev-Workstation,Build-Server,4,Stolen SSH key
+Dev-Workstation,App-Server,6,Hard-coded credentials in code
+File-Server,Backup-Server,7,Backup password in a file
+File-Server,Admin-Workstation,10,Credential dump
+App-Server,Database-Server,9,Default database password
+Build-Server,App-Server,3,Deployment keys
+Build-Server,Domain-Controller,13,Build account has domain rights
+Backup-Server,Domain-Controller,8,Copy of AD database
+Backup-Server,Database-Server,7,Unencrypted database backup
+Admin-Workstation,Jump-Server,3,Saved RDP session
+Admin-Workstation,Domain-Controller,7,Pass-the-hash
+Jump-Server,Domain-Controller,4,Admin login
+Jump-Server,Database-Server,5,Admin access
+Jump-Server,Log-Server,6,Admin access to SIEM
+Domain-Controller,Database-Server,2,Domain admin rights
+Domain-Controller,Log-Server,3,Disable logging
+Finance-Server,Database-Server,8,Reporting database link

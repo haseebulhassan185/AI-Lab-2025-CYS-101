@@ -1,0 +1,156 @@
+origin,destination,distance
+Karachi,Hub,30
+Karachi,Thatta,100
+Karachi,Hyderabad,165
+Karachi,Ormara,340
+Thatta,Hyderabad,100
+Thatta,Badin,110
+Hyderabad,Badin,120
+Hyderabad,Jamshoro,15
+Hyderabad,Tando Allahyar,40
+Hyderabad,Mirpur Khas,70
+Hyderabad,Nawabshah,170
+Tando Allahyar,Mirpur Khas,35
+Mirpur Khas,Umerkot,65
+Mirpur Khas,Sanghar,90
+Umerkot,Mithi,85
+Sanghar,Nawabshah,60
+Nawabshah,Khairpur,130
+Nawabshah,Sukkur,160
+Khairpur,Sukkur,25
+Sukkur,Shikarpur,30
+Sukkur,Ghotki,80
+Shikarpur,Larkana,35
+Shikarpur,Jacobabad,55
+Larkana,Dadu,80
+Dadu,Sehwan,65
+Sehwan,Jamshoro,100
+Ghotki,Rahim Yar Khan,110
+Jacobabad,Dera Murad Jamali,100
+Dera Murad Jamali,Sibi,105
+Sibi,Quetta,150
+Hub,Uthal,50
+Uthal,Bela,60
+Bela,Khuzdar,180
+Khuzdar,Kalat,190
+Kalat,Mastung,90
+Mastung,Quetta,50
+Quetta,Pishin,50
+Pishin,Chaman,80
+Quetta,Nushki,150
+Nushki,Dalbandin,130
+Quetta,Loralai,200
+Quetta,Zhob,330
+Loralai,Zhob,150
+Loralai,Dera Ghazi Khan,210
+Zhob,Dera Ismail Khan,250
+Ormara,Pasni,190
+Pasni,Gwadar,110
+Pasni,Turbat,150
+Gwadar,Turbat,160
+Turbat,Panjgur,150
+Rahim Yar Khan,Bahawalpur,170
+Rahim Yar Khan,Rajanpur,140
+Bahawalpur,Lodhran,40
+Lodhran,Multan,60
+Bahawalpur,Bahawalnagar,135
+Bahawalnagar,Pakpattan,140
+Pakpattan,Sahiwal,45
+Multan,Khanewal,65
+Multan,Vehari,85
+Multan,Muzaffargarh,60
+Multan,Dera Ghazi Khan,90
+Multan,Jhang,175
+Multan,Faisalabad,240
+Khanewal,Vehari,55
+Khanewal,Sahiwal,95
+Sahiwal,Okara,55
+Okara,Lahore,125
+Lahore,Kasur,55
+Lahore,Sheikhupura,40
+Lahore,Narowal,110
+Lahore,Sialkot,125
+Lahore,Gujranwala,70
+Lahore,Faisalabad,130
+Lahore,Islamabad,375
+Sheikhupura,Nankana Sahib,35
+Sheikhupura,Gujranwala,45
+Nankana Sahib,Faisalabad,85
+Muzaffargarh,Layyah,90
+Muzaffargarh,Dera Ghazi Khan,70
+Layyah,Dera Ghazi Khan,85
+Layyah,Bhakkar,90
+Dera Ghazi Khan,Rajanpur,65
+Dera Ghazi Khan,Dera Ismail Khan,130
+Faisalabad,Toba Tek Singh,90
+Faisalabad,Jhang,80
+Faisalabad,Chiniot,35
+Faisalabad,Sargodha,95
+Faisalabad,Islamabad,300
+Toba Tek Singh,Jhang,40
+Jhang,Chiniot,55
+Chiniot,Sargodha,80
+Sargodha,Khushab,60
+Sargodha,Mandi Bahauddin,90
+Sargodha,Islamabad,230
+Khushab,Mianwali,90
+Mianwali,Bhakkar,70
+Mianwali,Lakki Marwat,100
+Bhakkar,Dera Ismail Khan,90
+Gujranwala,Sialkot,55
+Gujranwala,Hafizabad,45
+Gujranwala,Gujrat,55
+Sialkot,Narowal,50
+Hafizabad,Mandi Bahauddin,55
+Mandi Bahauddin,Gujrat,50
+Gujrat,Jhelum,50
+Jhelum,Rawalpindi,115
+Jhelum,Chakwal,50
+Jhelum,Mirpur,55
+Chakwal,Rawalpindi,90
+Rawalpindi,Islamabad,15
+Rawalpindi,Taxila,30
+Rawalpindi,Murree,60
+Rawalpindi,Peshawar,175
+Rawalpindi,Abbottabad,125
+Rawalpindi,Rawalakot,140
+Taxila,Wah Cantt,10
+Taxila,Attock,60
+Attock,Nowshera,80
+Islamabad,Murree,65
+Islamabad,Haripur,65
+Islamabad,Swabi,120
+Haripur,Abbottabad,50
+Abbottabad,Mansehra,25
+Mansehra,Balakot,35
+Mansehra,Besham,130
+Mansehra,Muzaffarabad,80
+Besham,Mingora,140
+Besham,Chilas,190
+Chilas,Gilgit,130
+Gilgit,Karimabad,100
+Gilgit,Skardu,240
+Murree,Kohala,40
+Kohala,Muzaffarabad,75
+Muzaffarabad,Bagh,70
+Bagh,Rawalakot,60
+Rawalakot,Kotli,100
+Kotli,Mirpur,60
+Peshawar,Nowshera,40
+Peshawar,Charsadda,30
+Peshawar,Mardan,60
+Peshawar,Landi Kotal,55
+Peshawar,Kohat,60
+Charsadda,Mardan,30
+Mardan,Swabi,30
+Mardan,Mingora,110
+Mingora,Kalam,95
+Mingora,Dir,140
+Dir,Timergara,40
+Dir,Chitral,130
+Kohat,Hangu,35
+Kohat,Karak,55
+Hangu,Parachinar,125
+Karak,Bannu,75
+Bannu,Lakki Marwat,30
+Bannu,Dera Ismail Khan,100

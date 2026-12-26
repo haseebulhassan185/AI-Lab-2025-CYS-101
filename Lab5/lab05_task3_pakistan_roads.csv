@@ -1,0 +1,44 @@
+origin,destination,distance
+Karachi,Hyderabad,165
+Karachi,Khuzdar,420
+Karachi,Gwadar,640
+Hyderabad,Sukkur,330
+Sukkur,Quetta,430
+Sukkur,Rahim Yar Khan,200
+Khuzdar,Quetta,300
+Khuzdar,Sukkur,390
+Quetta,Dera Ghazi Khan,470
+Gwadar,Khuzdar,620
+Rahim Yar Khan,Bahawalpur,180
+Bahawalpur,Multan,100
+Multan,Dera Ghazi Khan,90
+Multan,Sahiwal,175
+Multan,Faisalabad,240
+Dera Ghazi Khan,Dera Ismail Khan,230
+Sahiwal,Lahore,180
+Faisalabad,Lahore,130
+Faisalabad,Sargodha,95
+Sargodha,Islamabad,230
+Faisalabad,Islamabad,300
+Dera Ismail Khan,Sargodha,260
+Dera Ismail Khan,Kohat,230
+Lahore,Gujranwala,85
+Lahore,Sialkot,125
+Gujranwala,Sialkot,55
+Gujranwala,Jhelum,160
+Lahore,Islamabad,375
+Jhelum,Rawalpindi,115
+Rawalpindi,Islamabad,15
+Islamabad,Peshawar,180
+Rawalpindi,Peshawar,175
+Peshawar,Mardan,60
+Peshawar,Kohat,60
+Kohat,Rawalpindi,200
+Islamabad,Abbottabad,120
+Abbottabad,Muzaffarabad,100
+Rawalpindi,Muzaffarabad,140
+Mardan,Abbottabad,130
+Abbottabad,Gilgit,470
+Gilgit,Skardu,240
+Mardan,Gilgit,650
+Jhelum,Muzaffarabad,200
