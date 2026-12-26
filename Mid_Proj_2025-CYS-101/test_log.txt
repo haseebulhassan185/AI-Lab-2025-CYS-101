@@ -1,0 +1,98 @@
+test_board_not_modified_by_check (__main__.AutoDrawTests.test_board_not_modified_by_check) ... ok
+test_dead_draw_depends_on_turn (__main__.AutoDrawTests.test_dead_draw_depends_on_turn) ... 
+[AUTO-DRAW: open line but wrong turn (X to move)]
+ X | O | X
+---+---+---
+ X | O | O
+---+---+---
+ O | 8 | X
+someone can still win = False
+ok
+test_dead_draw_with_two_empty_cells (__main__.AutoDrawTests.test_dead_draw_with_two_empty_cells) ... 
+[AUTO-DRAW: 2 cells left, O to move]
+ X | O | X
+---+---+---
+ X | O | 6
+---+---+---
+ O | X | 9
+someone can still win = False
+ok
+test_gui_ends_game_early_as_draw (__main__.AutoDrawTests.test_gui_ends_game_early_as_draw) ... 
+[AUTO-DRAW GUI game] status: 'Draw! Nobody can win now (2 cell(s) left unplayed)'  (empty cells left: 2)
+ok
+test_win_still_possible_early_game (__main__.AutoDrawTests.test_win_still_possible_early_game) ... ok
+test_win_still_possible_one_move_away (__main__.AutoDrawTests.test_win_still_possible_one_move_away) ... ok
+test_ai_never_loses_as_O (__main__.ExtraTests.test_ai_never_loses_as_O) ... 
+[AI as O] checked 569 complete games against every human strategy: AI never lost
+ok
+test_ai_never_loses_as_X (__main__.ExtraTests.test_ai_never_loses_as_X) ... 
+[AI as X] checked 73 complete games against every human strategy: AI never lost
+ok
+test_ai_prefers_winning_over_blocking (__main__.ExtraTests.test_ai_prefers_winning_over_blocking) ... ok
+test_full_cli_game_scripted (__main__.ExtraTests.test_full_cli_game_scripted) ... 
+[Scripted CLI game result]: O
+ok
+test_players_alternate (__main__.ExtraTests.test_players_alternate) ... ok
+test_pruning_gives_same_move_as_plain_minimax (__main__.ExtraTests.test_pruning_gives_same_move_as_plain_minimax) ... ok
+test_pruning_searches_fewer_states (__main__.ExtraTests.test_pruning_searches_fewer_states) ... 
+[Search effort from empty board] plain minimax: 549945 states, alpha-beta: 20865 states
+ok
+test_1_empty_board_at_start (__main__.RequiredTests.test_1_empty_board_at_start) ... 
+[TEST 1: empty board]
+ 1 | 2 | 3
+---+---+---
+ 4 | 5 | 6
+---+---+---
+ 7 | 8 | 9
+legal moves: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+ok
+test_2_occupied_cell_rejected (__main__.RequiredTests.test_2_occupied_cell_rejected) ... 
+[TEST 2: occupied cell]
+ 1 | 2 | 3
+---+---+---
+ 4 | X | 6
+---+---+---
+ 7 | 8 | 9
+CLI message: That cell is already occupied. Choose an empty cell.
+ok
+test_3_three_in_a_row_wins_and_stops_game (__main__.RequiredTests.test_3_three_in_a_row_wins_and_stops_game) ... 
+[TEST 3: X completes top row]
+ X | X | X
+---+---+---
+ O | O | 6
+---+---+---
+ 7 | 8 | 9
+winner = X
+ok
+test_4_draw (__main__.RequiredTests.test_4_draw) ... 
+[TEST 4: full board, no winner]
+ X | O | X
+---+---+---
+ X | O | O
+---+---+---
+ O | X | X
+draw = True
+ok
+test_5_ai_takes_immediate_win (__main__.RequiredTests.test_5_ai_takes_immediate_win) ... 
+[TEST 5: AI (O) should win]
+ X | X | 3
+---+---+---
+ O | O | 6
+---+---+---
+ X | 8 | 9
+AI plays cell 6
+ok
+test_6_ai_blocks_opponent_threat (__main__.RequiredTests.test_6_ai_blocks_opponent_threat) ... 
+[TEST 6: AI (O) must block]
+ X | X | 3
+---+---+---
+ 4 | O | 6
+---+---+---
+ 7 | 8 | 9
+AI plays cell 3
+ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 19.853s
+
+OK
